@@ -190,6 +190,18 @@ window.NAHIRA = {
       ],
       images: ["images/6.jpeg"],
     },
+    {
+      id: "",
+      category: "",
+      name: "",
+      price: 0,
+      badge: "",
+      fabric: "",
+      sizes: ["", "", "", ""],
+      description: "",
+      details: ["", "", ""],
+      images: [""],
+    },
   ],
 };
 
